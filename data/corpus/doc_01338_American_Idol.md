@@ -1,0 +1,7 @@
+# American_Idol
+
+## Overview
+The show had been criticized in earlier seasons over the onerous contract contestants had to sign that gave excessive control to 19 Entertainment over their future career, and handed a large part of their future earnings to the management.
+
+## Details
+Generated for HRS Challenge.

@@ -1,0 +1,7 @@
+# American_Idol
+
+## Overview
+On May 30, 2006, Taylor Hicks was named American Idol, with Katharine McPhee the runner-up. "Do I Make You Proud" was released as Hicks' first single and McPhee's was "My Destiny".
+
+## Details
+Generated for HRS Challenge.

@@ -1,0 +1,7 @@
+# New_Delhi
+
+## Overview
+The foundation stone of the city was laid by George V, Emperor of India during the Delhi Durbar of 1911. It was designed by British architects, Sir Edwin Lutyens and Sir Herbert Baker. The new capital was inaugurated on 13 February 1931, by India's Viceroy Lord Irwin.
+
+## Details
+Generated for HRS Challenge.

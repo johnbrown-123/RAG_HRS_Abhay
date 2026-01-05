@@ -1,0 +1,7 @@
+# Nanjing
+
+## Overview
+Some of the leading art groups of China are based in Nanjing; they include the Qianxian Dance Company, Nanjing Dance Company, Jiangsu Peking Opera Institute and Nanjing Xiaohonghua Art Company among others.
+
+## Details
+Generated for HRS Challenge.

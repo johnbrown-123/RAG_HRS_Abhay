@@ -1,0 +1,7 @@
+# Nanjing
+
+## Overview
+Nanjing is one of the most beautiful cities of mainland China with lush green parks, natural scenic lakes, small mountains, historical buildings and monuments, relics and much more, which attracts thousands of tourists every year.
+
+## Details
+Generated for HRS Challenge.

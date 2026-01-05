@@ -1,0 +1,7 @@
+# High-definition_television
+
+## Overview
+Early HDTV commercial experiments, such as NHK's MUSE, required over four times the bandwidth of a standard-definition broadcast. Despite efforts made to reduce analog HDTV to about twice the bandwidth of SDTV, these television formats were still distributable only by satellite.
+
+## Details
+Generated for HRS Challenge.

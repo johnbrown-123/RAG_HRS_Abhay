@@ -1,0 +1,7 @@
+# Separation_of_powers_under_the_United_States_Constitution
+
+## Overview
+During the Age of Enlightenment, philosophers such as John Locke advocated the principle in their writings, whereas others, such as Thomas Hobbes, strongly opposed it. Montesquieu was one of the foremost supporters of separating the legislature, the executive, and the judiciary. His writings considerably influenced the opinions of the framers of the United States Constitution.
+
+## Details
+Generated for HRS Challenge.

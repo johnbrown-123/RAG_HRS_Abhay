@@ -1,0 +1,7 @@
+# Saint_Barth%C3%A9lemy
+
+## Overview
+Agricultural production on the island is difficult given the dry and rocky terrain, but the early settlers managed to produce vegetables, cotton, pineapples, salt, bananas and also fishing. Sweet potato is also grown in patches. The islanders developed commerce through the port of Gustavia. Duty-free port attractions, retail trade, high-end tourism (mostly from North America) and its luxury hotels and villas have increased the island's prosperity, reflected in the high standard of living of its citizens.
+
+## Details
+Generated for HRS Challenge.

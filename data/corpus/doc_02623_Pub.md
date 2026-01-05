@@ -1,0 +1,7 @@
+# Pub
+
+## Overview
+Organisations such as Wetherspoons, Punch Taverns and O'Neill's were formed in the UK in the wake of the Beer Orders. A PubCo is a company involved in the retailing but not the manufacture of beverages, while a Pub chain may be run either by a PubCo or by a brewery.
+
+## Details
+Generated for HRS Challenge.

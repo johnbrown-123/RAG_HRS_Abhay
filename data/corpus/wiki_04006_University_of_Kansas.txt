@@ -1,0 +1,1 @@
+KU's academic computing department was an active participant in setting up the Internet and is the developer of the early Lynx text based web browser. Lynx itself provided hypertext browsing and navigation prior to Tim Berners Lee's invention of HTTP and HTML.

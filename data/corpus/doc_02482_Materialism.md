@@ -1,0 +1,7 @@
+# Materialism
+
+## Overview
+Materialism belongs to the class of monist ontology. As such, it is different from ontological theories based on dualism or pluralism. For singular explanations of the phenomenal reality, materialism would be in contrast to idealism, neutral monism, and spiritualism.
+
+## Details
+Generated for HRS Challenge.

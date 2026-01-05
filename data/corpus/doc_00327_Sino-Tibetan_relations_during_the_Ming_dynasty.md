@@ -1,0 +1,7 @@
+# Sino-Tibetan_relations_during_the_Ming_dynasty
+
+## Overview
+Dreyfus writes that after the Phagmodrupa lost its centralizing power over Tibet in 1434, several attempts by other families to establish hegemonies failed over the next two centuries until 1642 with the 5th Dalai Lama's effective hegemony over Tibet.
+
+## Details
+Generated for HRS Challenge.

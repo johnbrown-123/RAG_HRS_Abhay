@@ -1,0 +1,7 @@
+# Atlantic_City,_New_Jersey
+
+## Overview
+As of September 2014, the greater Atlantic City area has one of the highest unemployment rates in the country at 13.8%, out of labor force of around 141,000.
+
+## Details
+Generated for HRS Challenge.

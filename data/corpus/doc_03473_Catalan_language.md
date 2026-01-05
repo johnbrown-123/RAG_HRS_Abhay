@@ -1,0 +1,7 @@
+# Catalan_language
+
+## Overview
+Western Catalan comprises the two dialects of Northwestern Catalan and Valencian; the Eastern block comprises four dialects: Central Catalan, Balearic, Rossellonese, and Alguerese. Each dialect can be further subdivided in several subdialects.
+
+## Details
+Generated for HRS Challenge.

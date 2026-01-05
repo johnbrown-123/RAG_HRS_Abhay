@@ -1,0 +1,7 @@
+# Saint_Helena
+
+## Overview
+The UK national curriculum is adapted for local use. A range of qualifications are offered – from GCSE, A/S and A2, to Level 3 Diplomas and VRQ qualifications:
+
+## Details
+Generated for HRS Challenge.

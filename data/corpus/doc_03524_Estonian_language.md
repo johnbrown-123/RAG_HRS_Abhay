@@ -1,0 +1,7 @@
+# Estonian_language
+
+## Overview
+The return of Soviet immigrants to their countries of origin has brought the proportion of Estonians in Estonia back above 70%. And again as in Latvia, today many of the remnant non-Estonians in Estonia have adopted the Estonian language; about 40% at the 2000 census.
+
+## Details
+Generated for HRS Challenge.

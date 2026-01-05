@@ -1,0 +1,7 @@
+# To_Kill_a_Mockingbird
+
+## Overview
+Lee had lost her mother, who suffered from mental illness, six years before she met Hohoff at Lippincott’s offices. Her father, a lawyer on whom Atticus was modeled, would die two years after the publication of To Kill a Mockingbird.
+
+## Details
+Generated for HRS Challenge.

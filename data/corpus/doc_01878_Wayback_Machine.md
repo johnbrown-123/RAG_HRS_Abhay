@@ -1,0 +1,7 @@
+# Wayback_Machine
+
+## Overview
+Information had been kept on digital tape for five years, with Kahle occasionally allowing researchers and scientists to tap into the clunky database. When the archive reached its fifth anniversary, it was unveiled and opened to the public in a ceremony at the University of California, Berkeley.
+
+## Details
+Generated for HRS Challenge.

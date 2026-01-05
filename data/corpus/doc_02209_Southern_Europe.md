@@ -1,0 +1,7 @@
+# Southern_Europe
+
+## Overview
+Cooler climates can be found in certain parts of Southern European countries, for example within the mountain ranges of Spain and Italy. Additionally, the north coast of Spain experiences a wetter Atlantic climate.
+
+## Details
+Generated for HRS Challenge.

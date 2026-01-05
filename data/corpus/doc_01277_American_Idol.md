@@ -1,0 +1,7 @@
+# American_Idol
+
+## Overview
+In what was to become a tradition, Clarkson performed the coronation song during the finale, and released the song immediately after the season ended. The single, "A Moment Like This", went on to break a 38-year-old record held by The Beatles for the biggest leap to number one on the Billboard Hot 100. Guarini did not release any song immediately after the show and remains the only runner-up not to do so. Both Clarkson and Guarini made a musical film, From Justin to Kelly, which was released in 2003 but was widely panned. Clarkson has since become the most successful Idol contestant internationally, with worldwide album sales of more than 23 million.
+
+## Details
+Generated for HRS Challenge.

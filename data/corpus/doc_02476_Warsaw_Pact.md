@@ -1,0 +1,7 @@
+# Warsaw_Pact
+
+## Overview
+The multi-national Communist armed forces' sole joint action was the Warsaw Pact invasion of Czechoslovakia in August 1968. All member countries, with the exception of the Socialist Republic of Romania and the People's Republic of Albania participated in the invasion.
+
+## Details
+Generated for HRS Challenge.

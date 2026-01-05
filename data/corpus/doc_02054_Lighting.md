@@ -1,0 +1,7 @@
+# Lighting
+
+## Overview
+Indoor lighting is usually accomplished using light fixtures, and is a key part of interior design. Lighting can also be an intrinsic component of landscape projects.
+
+## Details
+Generated for HRS Challenge.

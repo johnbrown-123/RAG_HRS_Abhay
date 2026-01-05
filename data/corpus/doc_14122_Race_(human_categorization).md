@@ -1,0 +1,7 @@
+# Race_(human_categorization)
+
+## Overview
+Basically, race in Brazil was "biologized", but in a way that recognized the difference between ancestry (which determines genotype) and phenotypic differences. There, racial identity was not governed by rigid descent rule, such as the one-drop rule, as it was in the United States. A Brazilian child was never automatically identified with the racial type of one or both parents, nor were there only a very limited number of categories to choose from, to the extent that full siblings can pertain to different racial groups.
+
+## Details
+Generated for HRS Challenge.

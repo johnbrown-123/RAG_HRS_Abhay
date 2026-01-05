@@ -1,0 +1,7 @@
+# University_of_Kansas
+
+## Overview
+The city management and urban policy program was ranked first in the nation, and the special education program second, by U.S. News & World Report's 2016 rankings. USN&WR also ranked several programs in the top 25 among U.S. universities.
+
+## Details
+Generated for HRS Challenge.

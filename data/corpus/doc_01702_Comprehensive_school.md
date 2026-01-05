@@ -1,0 +1,7 @@
+# Comprehensive_school
+
+## Overview
+In principle, comprehensive schools were conceived as "neighbourhood" schools for all students in a specified catchment area. Current education reforms with Academies Programme, Free Schools and University Technical Colleges will no doubt have some impact on the comprehensive ideal but it is too early to say to what degree.
+
+## Details
+Generated for HRS Challenge.

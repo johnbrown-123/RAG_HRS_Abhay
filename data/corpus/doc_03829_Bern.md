@@ -1,0 +1,7 @@
+# Bern
+
+## Overview
+The Federal Palace (Bundeshaus), built from 1857 to 1902, which houses the national parliament, government and part of the federal administration, can also be visited.
+
+## Details
+Generated for HRS Challenge.

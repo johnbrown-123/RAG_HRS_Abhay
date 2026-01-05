@@ -1,0 +1,7 @@
+# Catalan_language
+
+## Overview
+In Eastern Catalan (except Majorcan), unstressed vowels reduce to three: /a e ɛ/ > [ə]; /o ɔ u/ > [u]; /i/ remains distinct. There are a few instances of unreduced [e], [o] in some words. Alguerese has lowered [ə] to [a].
+
+## Details
+Generated for HRS Challenge.

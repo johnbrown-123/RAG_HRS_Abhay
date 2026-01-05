@@ -1,0 +1,7 @@
+# Swaziland
+
+## Overview
+The University of Swaziland, Southern African Nazarene University, Swaziland Christian University are the institutions that offer university education in the country. A campus of Limkokwing University of Creative Technology can be found at Sidvwashini, a suburb of the capital Mbabane. There are some teaching and nursing assistant colleges around the country. Ngwane Teacher's College and William Pitcher College are the country's teaching colleges. The Good Shepherd Hospital in Siteki is home to the College for Nursing Assistants.
+
+## Details
+Generated for HRS Challenge.

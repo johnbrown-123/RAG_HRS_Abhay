@@ -1,0 +1,38 @@
+@echo off
+echo ==========================================
+echo HRS RAG - Windows End-to-End Check
+echo ==========================================
+
+:: Step 0: Check Data (Simulates the logic in reproduce.sh)
+if not exist "data\corpus" (
+    echo [Step 0] Data missing! Attempting to generate...
+    :: Make sure you moved download_real_data.py to src/data_generation.py!
+    python -m src.data_generation
+) else (
+    echo [Step 0] Data found. Skipping generation.
+)
+
+:: Step 1: Build Index
+echo.
+echo [Step 1] Building Index...
+python -m src.build_index --corpus ./data/corpus --out ./results/index --shards 4 --model sentence-transformers/all-MiniLM-L6-v2 --chunk-size 512 --overlap 128
+
+:: Step 2: Train Reranker
+echo.
+echo [Step 2] Fine-tuning Reranker...
+python -m src.rerank --mode train --model cross-encoder/ms-marco-MiniLM-L-6-v2 --qna ./data/qna/train.json --output ./results/reranker_tuned --epochs 1 --device cpu
+
+:: Step 3: Run Inference (Using dev.json to match your manual tests)
+echo.
+echo [Step 3] Running Pipeline...
+python -m src.pipeline --corpus ./data/corpus --qna ./data/qna/dev.json --index ./results/index --out ./results/answers.jsonl --device cpu
+
+:: Step 4: Evaluate
+echo.
+echo [Step 4] Evaluating...
+python eval.py --qna ./data/qna/dev.json --answers ./results/answers.jsonl --out ./results/metrics.json --latency ./results/latency.json
+
+echo.
+echo ==========================================
+echo Check Finished!
+pause

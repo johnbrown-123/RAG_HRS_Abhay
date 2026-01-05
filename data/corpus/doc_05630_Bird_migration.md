@@ -1,0 +1,7 @@
+# Bird_migration
+
+## Overview
+A related phenomenon called "abmigration" involves birds from one region joining similar birds from a different breeding region in the common winter grounds and then migrating back along with the new population. This is especially common in some waterfowl, which shift from one flyway to another.
+
+## Details
+Generated for HRS Challenge.

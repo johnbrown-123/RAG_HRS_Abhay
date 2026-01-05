@@ -1,0 +1,7 @@
+# 2008_Sichuan_earthquake
+
+## Overview
+On Children's Day, June 1, 2008, many parents went to the rubble of schools to mourn for their children. The surviving children, who were mostly living in relief centres, performed ceremonies marking the special day, but also acknowledging the earthquake.
+
+## Details
+Generated for HRS Challenge.

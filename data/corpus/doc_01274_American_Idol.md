@@ -1,0 +1,7 @@
+# American_Idol
+
+## Overview
+The first season of American Idol debuted as a summer replacement show in June 2002 on the Fox network. It was co-hosted by Ryan Seacrest and Brian Dunkleman.
+
+## Details
+Generated for HRS Challenge.

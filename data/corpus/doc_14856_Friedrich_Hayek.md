@@ -1,0 +1,7 @@
+# Friedrich_Hayek
+
+## Overview
+Hayek’s concept of the market as a spontaneous order has been recently applied to ecosystems to defend a broadly non-interventionist policy. Like the market, ecosystems contain complex networks of information, involve an ongoing dynamic process, contain orders within orders, and the entire system operates without being directed by a conscious mind. On this analysis, species takes the place of price as a visible element of the system formed by a complex set of largely unknowable elements. Human ignorance about the countless interactions between the organisms of an ecosystem limits our ability to manipulate nature. Since humans rely on the ecosystem to sustain themselves, we have a prima facie obligation to not disrupt such systems. This analysis of ecosystems as spontaneous orders does not rely on markets qualifying as spontaneous orders. As such, one need not endorse Hayek’s analysis of markets to endorse ecosystems as spontaneous orders.
+
+## Details
+Generated for HRS Challenge.

@@ -1,0 +1,7 @@
+# Sony_Music_Entertainment
+
+## Overview
+In 1929, ARC was founded through a merger of several smaller record companies, which, ultimately, transformed into one enterprise known as SME. In the depths of the Great Depression, the Columbia Phonograph Company (founded in 1888) in the U.S. (including its Okeh Records subsidiary) was acquired by ARC in 1934.
+
+## Details
+Generated for HRS Challenge.

@@ -1,0 +1,7 @@
+# Marshall_Islands
+
+## Overview
+In 2007, the Marshall Islands joined the International Labour Organization, which means its labour laws will comply with international benchmarks. This may impact business conditions in the islands.
+
+## Details
+Generated for HRS Challenge.

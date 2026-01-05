@@ -1,0 +1,7 @@
+# Armenia
+
+## Overview
+The Ottoman Empire began to collapse, and in 1908, the Young Turk Revolution overthrew the government of Sultan Hamid. In April 1909, the Adana massacre occurred in the Adana Vilayet of the Ottoman Empire resulting in the deaths of as many as 20,000–30,000 Armenians. The Armenians living in the empire hoped that the Committee of Union and Progress would change their second-class status. Armenian reform package (1914) was presented as a solution by appointing an inspector general over Armenian issues.
+
+## Details
+Generated for HRS Challenge.

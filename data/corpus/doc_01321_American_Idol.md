@@ -1,0 +1,7 @@
+# American_Idol
+
+## Overview
+Phillips became the winner, beating Sanchez. Prior to the announcement of the winner, season five finalist Ace Young proposed marriage to season three runner-up Diana DeGarmo on stage – which she accepted.
+
+## Details
+Generated for HRS Challenge.

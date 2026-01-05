@@ -1,0 +1,7 @@
+# Sino-Tibetan_relations_during_the_Ming_dynasty
+
+## Overview
+In order to seek out the Karmapa, the Yongle Emperor dispatched his eunuch Hou Xian and the Buddhist monk Zhi Guang (d. 1435) to Tibet. Traveling to Lhasa either through Qinghai or via the Silk Road to Khotan, Hou Xian and Zhi Guang did not return to Nanjing until 1407.
+
+## Details
+Generated for HRS Challenge.

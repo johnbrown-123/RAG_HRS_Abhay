@@ -1,0 +1,5602 @@
+[
+  {
+    "question_id": "5733be284776f41900661182",
+    "question": "To whom did the Virgin Mary allegedly appear in 1858 in Lourdes France?",
+    "answer": "Saint Bernadette Soubirous",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00000_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733bf84d058e614000b61be",
+    "question": "When did the Scholastic Magazine of Notre dame begin publishing?",
+    "answer": "September 1876",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00001_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733bed24776f41900661188",
+    "question": "Where is the headquarters of the Congregation of the Holy Cross?",
+    "answer": "Rome",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00002_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733a6424776f41900660f51",
+    "question": "How many BS level degrees are offered in the College of Engineering at Notre Dame?",
+    "answer": "eight",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00003_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733a70c4776f41900660f64",
+    "question": "What entity provides help with the management of time for new students at Notre Dame?",
+    "answer": "Learning Resource Center",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00004_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733a7bd4776f41900660f6b",
+    "question": "The granting of Doctorate degrees first occurred in what year at Notre Dame?",
+    "answer": "1924",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00005_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733ac31d058e614000b5ff3",
+    "question": "What institute at Notre Dame studies  the reasons for violent conflict?",
+    "answer": "Joan B. Kroc Institute for International Peace Studies",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00006_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733ad384776f41900660fec",
+    "question": "How many stories tall is the main library at Notre Dame?",
+    "answer": "14",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00007_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733ae924776f41900661014",
+    "question": "How many incoming students did Notre Dame admit in fall 2015?",
+    "answer": "3,577",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00008_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733afd3d058e614000b6045",
+    "question": "Where did U.S. News & World Report rank Notre Dame in its 2015-2016 university rankings?",
+    "answer": "18th overall",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00009_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733b0fb4776f41900661041",
+    "question": "What person was the Director of the Science Museum at Notre Dame in the late 19th century?",
+    "answer": "Father Joseph Carrier, C.S.C.",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00010_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733b1da4776f41900661068",
+    "question": "In what year did Albert Zahm begin comparing aeronatical models at Notre Dame?",
+    "answer": "1882",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00011_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733b2fe4776f4190066108f",
+    "question": "Work on a germ-free-life ended up in the creation of which Notre Dame institute?",
+    "answer": "The Lobund Institute",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00012_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733b3d64776f419006610a3",
+    "question": "Gurian created what in 1939 at Notre Dame?",
+    "answer": "The Review of Politics",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00013_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733b5344776f419006610dd",
+    "question": "Who was the president of Notre Dame in 2012?",
+    "answer": "John Jenkins",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00014_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733b5df4776f41900661105",
+    "question": "How many undergrads were attending Notre Dame in 2014?",
+    "answer": "8,448",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00015_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733b699d058e614000b6118",
+    "question": "What percentage of undergrads live on the Notre Dame campus?",
+    "answer": "80%",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00016_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733b7f74776f4190066112d",
+    "question": "What is Congregation of Holy Cross in Latin?",
+    "answer": "Congregatio a Sancta Cruce",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00017_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "57338653d058e614000b5c84",
+    "question": "What was the music hall at Notre Dame called?",
+    "answer": "Washington Hall",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00018_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "57338724d058e614000b5c9f",
+    "question": "What type of education was pushed at Notre Dame before its embracing of national standards?",
+    "answer": "scholastic and classical",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00019_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "573387acd058e614000b5cb1",
+    "question": "The Notre Dame football team got a new head coach in 1918, who was it?",
+    "answer": "Knute Rockne",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00020_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "573388ce4776f41900660cc3",
+    "question": "Catholic people identified with Notre Dame, what religious group did people feel Yale represented?",
+    "answer": "the Protestant establishment",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00021_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "57338a51d058e614000b5cf0",
+    "question": "Which person became vice-president of Notre Dame in 1933?",
+    "answer": "Father John Francis O'Hara",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00022_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733926d4776f41900660d8e",
+    "question": "Around the time that Rev. Cavanaugh became president of Notre Dame by how much did the undergrad student body of Notre Dame increase?",
+    "answer": "more than half",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00023_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "573393184776f41900660da6",
+    "question": "What was the lifespan of Theodore Hesburgh?",
+    "answer": "1917\u20132015",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00024_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "573393e1d058e614000b5dc2",
+    "question": "What type of educational institute is Hesburgh given credit for creating at Notre Dame?",
+    "answer": "coeducational",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00025_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "573394c84776f41900660ddd",
+    "question": "During what years was Edward Malloy president of Notre Dame?",
+    "answer": "1987\u20132005",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00026_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733974d4776f41900660e17",
+    "question": "When did John Jenkins become the president of Notre Dame?",
+    "answer": "2005",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00027_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "573398164776f41900660e21",
+    "question": "Which congregation is in charge of the Old College at Notre Dame?",
+    "answer": "Congregation of Holy Cross",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00028_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "573398ebd058e614000b5e66",
+    "question": "Which person oversaw the creation of a science hall at Notre Dame in 1883?",
+    "answer": "Fr. Zahm",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00029_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "57339a5bd058e614000b5e91",
+    "question": "How many halls are at Notre Dame that house students?",
+    "answer": "29",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00030_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "57339b36d058e614000b5ea3",
+    "question": "In what year did Notre Dame create the Office of Sustainability?",
+    "answer": "2008",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00031_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "57339c184776f41900660ea5",
+    "question": "In what year did Notre Dame first have a facility in England?",
+    "answer": "1968",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00032_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733a3cbd058e614000b5f3f",
+    "question": "What was Notre Dame's first college?",
+    "answer": "The College of Arts and Letters",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00033_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733a4c54776f41900660f2d",
+    "question": "Which president at Notre Dame created the College of Science?",
+    "answer": "Father Patrick Dillon",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00034_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733a55a4776f41900660f3a",
+    "question": "In 1899 Notre Dame formed which college?",
+    "answer": "School of Architecture",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00035_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733adb64776f41900661001",
+    "question": "In what year did the opening of a theology library at Notre Dame occur?",
+    "answer": "2015",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00036_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733b496d058e614000b60ce",
+    "question": "What caused many intellectual Catholics to leave europe in the 1930s?",
+    "answer": "The rise of Hitler and other dictators",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00037_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "573382a14776f41900660c2d",
+    "question": "The school known as Notre Dame is known by a more lengthy name, what is it?",
+    "answer": "University of Notre Dame du",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00038_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "573383494776f41900660c41",
+    "question": "What caused Notre Dame to become notable in the early 20th century?",
+    "answer": "its Fighting Irish football team",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00039_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "573383e94776f41900660c5a",
+    "question": "Where among US universities does Notre Dame rank?",
+    "answer": "among the top twenty",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00040_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733849bd058e614000b5c56",
+    "question": "In what year was Father Edward Sorin given two years to create a college?",
+    "answer": "1842",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00041_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "573385394776f41900660c7f",
+    "question": "In what year did the initial degrees get handed out at Notre Dame?",
+    "answer": "1849",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00042_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733c0064776f41900661198",
+    "question": "Which television station finds its home at Notre Dame?",
+    "answer": "NDtv",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00043_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733c0e6d058e614000b61d7",
+    "question": "How much is Eddy Street Commons at Notre Dame expected to cost?",
+    "answer": "$215 million",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00044_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733c1a94776f419006611a6",
+    "question": "What does the acronym NCAA stand for?",
+    "answer": "National Collegiate Athletic Association",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00045_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733c29c4776f419006611b8",
+    "question": "To what conference did the Fighting Irish go after the Big East?",
+    "answer": "the ACC",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00046_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733c3184776f419006611c2",
+    "question": "Who currently provides uniforms to Notre Dame sport teams?",
+    "answer": "Under Armour",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00047_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733c4494776f419006611da",
+    "question": "Which team did Notre Dame's football team find inspiration from?",
+    "answer": "Michigan Wolverines football team",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00048_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733c743d058e614000b622d",
+    "question": "What notable football player played at Notre Dame from 1916 to 1920?",
+    "answer": "George Gipp",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00049_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733ca05d058e614000b6263",
+    "question": "What is displayed at Zahm House for football home games at Notre Dame?",
+    "answer": "two-story banner",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00050_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733caf74776f4190066124c",
+    "question": "How many wins does the Notre Dame men's basketball team have?",
+    "answer": "over 1,600",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00051_University_of_Notre_Dame.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733cbdad058e614000b628d",
+    "question": "Who wrote the original lyrics to the Notre Dame Victory March?",
+    "answer": "John F. Shea",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00052_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733ccbe4776f41900661270",
+    "question": "Ronald Reagan had a nickname, what was it?",
+    "answer": "The Gipper",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00053_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "5733cd504776f4190066128e",
+    "question": "Which Secretary of State attended Notre Dame?",
+    "answer": "Condoleezza Rice",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00054_University_of_Notre_Dame.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "University_of_Notre_Dame"
+    }
+  },
+  {
+    "question_id": "56be85543aeaaa14008c9063",
+    "question": "When did Beyonce start becoming popular?",
+    "answer": "in the late 1990s",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00055_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be86cf3aeaaa14008c9076",
+    "question": "After her second solo album, what other entertainment venture did Beyonce explore?",
+    "answer": "acting",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00056_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be88473aeaaa14008c9080",
+    "question": "In her music, what are some recurring elements in them?",
+    "answer": "love, relationships, and monogamy",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00057_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be892d3aeaaa14008c908b",
+    "question": "Beyonce's younger sibling also sang with her in what band?",
+    "answer": "Destiny's Child",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00058_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be8a583aeaaa14008c9094",
+    "question": "What town did Beyonce go to school in?",
+    "answer": "Fredericksburg",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00059_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be8bab3aeaaa14008c909f",
+    "question": "Who decided to place Beyonce's group in Star Search the talent show?",
+    "answer": "Arne Frager",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00060_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be8c8a3aeaaa14008c90a9",
+    "question": "Which film featured Destiny's Child's first major single?",
+    "answer": "Men in Black",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00061_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be8d423aeaaa14008c90b2",
+    "question": "What mental health issue did Beyonce go through?",
+    "answer": "depression",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00062_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be8e353aeaaa14008c90c6",
+    "question": "\"Charlie's Angels\" featured which single from the band members?",
+    "answer": "Independent Women Part I",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00063_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be8fdf3aeaaa14008c90da",
+    "question": "Who did Beyonce star with in the movie, \"Austin Powers in Goldmember\"?",
+    "answer": "Mike Myers",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00064_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be90ee3aeaaa14008c90e4",
+    "question": "What was the highest Beyonce's first solo recording achieved in the Billboard Hot 100?",
+    "answer": "number four",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00065_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be91b23aeaaa14008c90f0",
+    "question": "Destiny's Child's final album was named what?",
+    "answer": "Destiny Fulfilled",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00066_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be932e3aeaaa14008c90f9",
+    "question": "How many albums did Beyonce sell in the first week when she released her second album?",
+    "answer": "541,000",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00067_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be94703aeaaa14008c9102",
+    "question": "What movie did Beyonce act in 2006?",
+    "answer": "The Pink Panther",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00068_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be95823aeaaa14008c910c",
+    "question": "Beyonce got married in 2008 to whom?",
+    "answer": "Jay Z",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00069_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be96653aeaaa14008c9116",
+    "question": "Beyonce portrayed which character in the film, Cadillac Records?",
+    "answer": "Etta James",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00070_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be973d3aeaaa14008c9120",
+    "question": "How many awards was Beyonce nominated for at the 52nd Grammy Awards?",
+    "answer": "ten",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00071_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be97c73aeaaa14008c912a",
+    "question": "Beyonce would take a break from music in which year?",
+    "answer": "2010",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00072_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be99b53aeaaa14008c913e",
+    "question": "In which year was reports about Beyonce performing for Muammar Gaddafi surface?",
+    "answer": "2011",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00073_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be9add3aeaaa14008c9152",
+    "question": "Beyonce's fourth album debuted in what year?",
+    "answer": "2011",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00074_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be9bb83aeaaa14008c915c",
+    "question": "When did Beyonce have her first child?",
+    "answer": "January 7, 2012",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00075_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be9c863aeaaa14008c9166",
+    "question": "Destiny's Child released a compilation album about which topic?",
+    "answer": "romance",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00076_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be9d3d3aeaaa14008c9170",
+    "question": "How many dates did Beyonce's \"The Mrs. Carter Show\" entail?",
+    "answer": "132",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00077_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be9e453aeaaa14008c917a",
+    "question": "Where did Beyonce release her 5th album to a huge surprise?",
+    "answer": "the iTunes Store",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00078_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56be9eea3aeaaa14008c9184",
+    "question": "How many awards did Beyonce take home with her at the 57th Grammy Awards?",
+    "answer": "three",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00079_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bea27b3aeaaa14008c9199",
+    "question": "Beyonce released the song \"Formation\" on which online music service?",
+    "answer": "Tidal",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00080_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bea5f23aeaaa14008c91a1",
+    "question": "As of April 2014, how many albums have Jay Z and Beyonce sold together?",
+    "answer": "300 million",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00081_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bea8463aeaaa14008c91a9",
+    "question": "Jay Z and Beyonce attended which event together in August of 2011?",
+    "answer": "MTV Video Music Awards",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00082_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bea9043aeaaa14008c91b1",
+    "question": "Jay Z has a website called what?",
+    "answer": "Lifeandtimes.com",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00083_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56beab283aeaaa14008c91cc",
+    "question": "Beyonce and Jay-Z went to a rally for the acquittal of whom?",
+    "answer": "George Zimmerman",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00084_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56beabab3aeaaa14008c91db",
+    "question": "Beyonce did an interview with which magazine and was asked about feminism?",
+    "answer": "Vogue",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00085_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56beb0683aeaaa14008c9211",
+    "question": "Beyonce signed a letter with who in 2015?",
+    "answer": "the ONE Campaign",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00086_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56beb2a43aeaaa14008c9239",
+    "question": "Beyonce along with Jay Z met with whom's family after their death?",
+    "answer": "Freddie Gray",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00087_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56beb4023aeaaa14008c9252",
+    "question": "Beyonce beat out which musical artists for most paid between June 2007 and June 2008?",
+    "answer": "Madonna and Celine Dion",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00088_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56beb50f3aeaaa14008c926f",
+    "question": "Beyonce's range in singing is how many octaves?",
+    "answer": "four",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00089_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56beb5b23aeaaa14008c9283",
+    "question": "Music from Beyonce is generally categorized as what genre?",
+    "answer": "R&B",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00090_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56beb67d3aeaaa14008c929a",
+    "question": "Beyonce does not create which aspect of her music?",
+    "answer": "beats",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00091_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56beb9203aeaaa14008c92d1",
+    "question": "Pop Songwriter of the Year award in 2001 was awarded to whom?",
+    "answer": "Beyonc\u00e9",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00092_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56beba293aeaaa14008c92ef",
+    "question": "To whom did Beyonce credit as her major influence on her music?",
+    "answer": "Michael Jackson",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00093_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bebba63aeaaa14008c930b",
+    "question": "What themes were influenced by her acting role in Dreamgirls?",
+    "answer": "feminism and female empowerment",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00094_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bec1c53aeaaa14008c936b",
+    "question": "Beyonce has noted which first lady with saying \"She proves you can do it all\"?",
+    "answer": "Michelle Obama",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00095_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bec29b3aeaaa14008c937f",
+    "question": "Beyonce had an all-female tour band whose name was what?",
+    "answer": "Suga Mama",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00096_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bec3303aeaaa14008c9391",
+    "question": "What characteristics has Beyonce received acclaim for?",
+    "answer": "stage presence and voice",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00097_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bec3ea3aeaaa14008c939f",
+    "question": "Beyonce self proclaimed alter ego is named what?",
+    "answer": "Sasha Fierce",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00098_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bec4de3aeaaa14008c93bb",
+    "question": "Beyonce's sex appeal is characterized as what?",
+    "answer": "wide-ranging",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00099_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bec5d53aeaaa14008c93d9",
+    "question": "in September 2010, what career area did Beyonce start exploring?",
+    "answer": "modelling",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00100_Beyonc\u00e9.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bec6763aeaaa14008c93f4",
+    "question": "Which parent of Beyonce's help co-write a book?",
+    "answer": "Her mother",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00101_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bec6de3aeaaa14008c9407",
+    "question": "Beyonce has a fan base that is referred to as what?",
+    "answer": "The Bey Hive",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00102_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bec7b63aeaaa14008c9422",
+    "question": "Beyonce has a clothing line known as what?",
+    "answer": "House of Der\u00e9on",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00103_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bec8a13aeaaa14008c943f",
+    "question": "Which racial community gave criticism to Beyonce?",
+    "answer": "African-American",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00104_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bec94f3aeaaa14008c944f",
+    "question": "Artist of the Decade was bestowed upon Beyonce from which magazine?",
+    "answer": "The Guardian",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00105_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bec9f13aeaaa14008c9467",
+    "question": "Which rock band cited Beyonce on their third album?",
+    "answer": "White Rabbits",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00106_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56beca973aeaaa14008c9477",
+    "question": "VH1 declared what song the \"Greatest song of the 2000s?\"",
+    "answer": "Crazy in Love",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00107_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56becb8d3aeaaa14008c9495",
+    "question": "How many copies of her albums as Beyonce sold in the US?",
+    "answer": "15 million",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00108_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56becc903aeaaa14008c949f",
+    "question": "How many Grammys has Beyonce won total with and without Destiny's Child?",
+    "answer": "20",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00109_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bed07e3aeaaa14008c94a9",
+    "question": "Which soda company has Beyonce partnered with since 2002?",
+    "answer": "Pepsi",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00110_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bed1243aeaaa14008c94b3",
+    "question": "Beyonce worked with who on her perfumes, True Star and True Star Gold?",
+    "answer": "Tommy Hilfiger",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00111_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bed17a3aeaaa14008c94bd",
+    "question": "How young was Beyonce when she acquired deals from American Express and L'Oreal?",
+    "answer": "18",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00112_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bed22d3aeaaa14008c94c1",
+    "question": "Who did Bayonce's management go into business with in 2014?",
+    "answer": "fashion retailer Topshop",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00113_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bed2993aeaaa14008c94c9",
+    "question": "When was it discovered Beyonce was a co-owner of the music service, Tidal?",
+    "answer": "March 30, 2015",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00114_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bed32f3aeaaa14008c94cf",
+    "question": "House of Dereon became known through Beyonce and which of Beyonce's relatives?",
+    "answer": "her mother",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00115_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bed38e3aeaaa14008c94d9",
+    "question": "What type of accessory company did Beyonce partner with in 2005?",
+    "answer": "shoe",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00116_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bed3e63aeaaa14008c94e0",
+    "question": "Beyonce, during October 2014, partnered with whom to produce an outdoor line of clothing?",
+    "answer": "Topshop",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00117_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bed4553aeaaa14008c94e5",
+    "question": "What national disaster caused Beyonce to create the Survivor Foundation?",
+    "answer": "Hurricane Katrina",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00118_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bed4c23aeaaa14008c94ed",
+    "question": "Who did Beyonce participate with in the Hope for Haiti Now: A Global Benefit?",
+    "answer": "George Clooney and Wyclef Jean",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00119_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "56bed5983aeaaa14008c94f3",
+    "question": "Which national event caused Beyonce to produce \"Demand a Plan?\"",
+    "answer": "Sandy Hook Elementary School shooting",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00120_Beyonc\u00e9.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Beyonc\u00e9"
+    }
+  },
+  {
+    "question_id": "5733bd9bd058e614000b6199",
+    "question": "Where does the state's name come from?",
+    "answer": "Spanish word monta\u00f1a (mountain)",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00121_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5733d7164776f4190066132e",
+    "question": "What year was the state tree selected?",
+    "answer": "1908",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00122_Montana.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5733d7fd4776f41900661342",
+    "question": "When was the state song composed?",
+    "answer": "1910",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00123_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5733d858d058e614000b63c7",
+    "question": "What is Montana's motto? ",
+    "answer": "Oro y Plata",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00124_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5733e9864776f419006614cc",
+    "question": "How much of the states population does the \"Big 7\" have?",
+    "answer": "35 percent",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00125_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5733eefe4776f4190066154b",
+    "question": "How many counties does Montana have?",
+    "answer": "56",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00126_Montana.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5733f18ad058e614000b6643",
+    "question": "Where does the state's name mean?",
+    "answer": "\"mountain\"",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00127_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5733f5d34776f419006615bb",
+    "question": "What is the total area of Montana?",
+    "answer": "147,040 square miles",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00128_Montana.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573408fed058e614000b6835",
+    "question": "Where are most of the states mountain ranges?",
+    "answer": "western half of the state",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00129_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573409bed058e614000b6839",
+    "question": "Which direction do the rivers flow near the Triple Divide Peak?",
+    "answer": "north",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00130_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "57340a0dd058e614000b6851",
+    "question": "How high is the Beartooth Plateau?",
+    "answer": "over 10,000 feet",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00131_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "57340bdf4776f419006617a3",
+    "question": "How many seats do Democrats hold in the state US Senate's seats?",
+    "answer": "one",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00132_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "57341184d058e614000b68da",
+    "question": "In elections, what is Montana considered?",
+    "answer": "a swing state",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00133_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573412ebd058e614000b68f0",
+    "question": "What is the name of the busiest airport in Montana?",
+    "answer": "Bozeman Yellowstone International Airport",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00134_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573413594776f41900661803",
+    "question": "What is the states largest railway?",
+    "answer": "BNSF Railway",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00135_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573414644776f4190066180d",
+    "question": "What is the name of the big game hunting foundation in Montana?",
+    "answer": "Rocky Mountain Elk Foundation",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00136_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "57341539d058e614000b6906",
+    "question": "Since when has Montana been a destination for trout fisheries?",
+    "answer": "1930s",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00137_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5734161dd058e614000b690e",
+    "question": "When was the Montana Territory formed?",
+    "answer": "April 26, 1864",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00138_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573416974776f41900661835",
+    "question": "How many miles of rivers are known for high class trout?",
+    "answer": "450",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00139_Montana.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5734173b4776f4190066184f",
+    "question": "What rivers form the Missouri River?",
+    "answer": "Jefferson, Madison and Gallatin rivers",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00140_Montana.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "57341835d058e614000b693e",
+    "question": "Which direction does the Yellowstone River flow through the national park?",
+    "answer": "north",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00141_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5734192ad058e614000b6942",
+    "question": "How many named lakes are there in Montana?",
+    "answer": "at least 3,223",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00142_Montana.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573419714776f41900661871",
+    "question": "About how much area do forests cover the state?",
+    "answer": "approximately 25 percent",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00143_Montana.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "57341b484776f41900661885",
+    "question": "How many different types of fish are diverse to Montana?",
+    "answer": "90",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00144_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "57341c46d058e614000b6954",
+    "question": "What is the annual precipitation?",
+    "answer": "15 inches",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00145_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "57341cf4d058e614000b6964",
+    "question": "How many tax brackets does Montana have?",
+    "answer": "7",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00146_Montana.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "57341d964776f419006618b3",
+    "question": "About how many Native Americans live in Montana?",
+    "answer": "Approximately 66,000",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00147_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "57341fc9d058e614000b6974",
+    "question": "What is the largest European-American race in Montana?",
+    "answer": "German",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00148_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5734205b4776f419006618e7",
+    "question": "What percentage of the population in Montana are Native peoples?",
+    "answer": "6.5 percent",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00149_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573420e34776f419006618ed",
+    "question": "In what year did many cities in Montana set heat records?",
+    "answer": "2007",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00150_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5734215f4776f419006618fb",
+    "question": "What year was the Hellgate treaty formed?",
+    "answer": "1855",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00151_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573421c4d058e614000b69aa",
+    "question": "What was the name of the first US Army post?",
+    "answer": "Camp Cooke",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00152_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5734227dd058e614000b69bc",
+    "question": "What is the official language of Montana?",
+    "answer": "English",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00153_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573422e44776f41900661927",
+    "question": "What percent of the state is White?",
+    "answer": "89.4 percent",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00154_Montana.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573424434776f41900661941",
+    "question": "What was the population of the state in 2015?",
+    "answer": "1,032,949",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00155_Montana.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573424d74776f41900661949",
+    "question": "What year was Jeannette Rankin vote against war the first time?",
+    "answer": "1917",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00156_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573425624776f41900661959",
+    "question": "About how many bison were in Montana in 1870?",
+    "answer": "over 13 million",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00157_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573425f84776f41900661969",
+    "question": "When did the Northern Pacific Railroad reach Montana from the west?",
+    "answer": "1881",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00158_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573426864776f4190066197d",
+    "question": "When was the first constitutional convention held in Montana?",
+    "answer": "1866",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00159_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "573426e6d058e614000b6a20",
+    "question": "What year did the Homestead Act provide land to settlers?",
+    "answer": "1862",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00160_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "57342785d058e614000b6a2e",
+    "question": "When was the Desert Land Act passed?",
+    "answer": "1877",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00161_Montana.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "57342802d058e614000b6a40",
+    "question": "Who promoted settlement in Montana in the early 1900s",
+    "answer": "James J. Hill",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00162_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5734288c4776f419006619bf",
+    "question": "When did Congress pass the Espionage Act?",
+    "answer": "1917",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00163_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5734296dd058e614000b6a6e",
+    "question": "How many Montanans entered the miltary in the first year of the war?",
+    "answer": "40,000-plus",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00164_Montana.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Montana"
+    }
+  },
+  {
+    "question_id": "5733bdc4d058e614000b61a3",
+    "question": "In the judgement, it is stated that the aim of the Genocide Convention, at its most simplest, is preventing the destruction of which victims?",
+    "answer": "entire human groups",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00165_Genocide.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "5733ba844776f41900661146",
+    "question": "Two bodies of the United Nations agreed with what restricted provision in defining genocide?",
+    "answer": "that biological-physical destruction was necessary",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00166_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "57335849d058e614000b589a",
+    "question": "In 1948, what general assembly resolution established genocide as a prosecutable act? ",
+    "answer": "the Convention on the Prevention and Punishment of the Crime of Genocide",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00167_Genocide.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "573392e24776f41900660d9c",
+    "question": "Which provision was initially included in the first write-up of the Convention and then removed?",
+    "answer": "political killings",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00168_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "5733963c4776f41900660df7",
+    "question": "Which group was accused by the ECHR of having an overly constricted idea of the meaning of destruction in defining genocide?",
+    "answer": "majority of legal scholars",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00169_Genocide.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "573344334776f419006607d2",
+    "question": "Prior to being a formal legal term, how was the word \"genocide\" used in an indictment scenario?",
+    "answer": "as a descriptive term",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00170_Genocide.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "573350a0d058e614000b5840",
+    "question": "What has been the primary focus in the study of genocide?",
+    "answer": "legal aspect of the term",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00171_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "5731eb9bb9d445190005e697",
+    "question": "When was the word \"genocide\" first used?",
+    "answer": "1944",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00172_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "5733c3c7d058e614000b61ef",
+    "question": "Several considerations were involved in meeting the requirement to determine what?  ",
+    "answer": "when the targeted part is substantial enough",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00173_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "5733c6224776f419006611f4",
+    "question": "The issue of what is raised by judges in Paragraph 13? ",
+    "answer": "perpetrators' access to the victims",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00174_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "5733ce494776f41900661298",
+    "question": "On which date did the Genocide Convention become effective?",
+    "answer": "12 January 1951",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00175_Genocide.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "5733cf6a4776f419006612a2",
+    "question": "In 1998 it was written that the CPPCG was a legal entity resulting in which type of compromise?",
+    "answer": "a diplomatic compromise",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00176_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "5733f7b64776f419006615e3",
+    "question": "What two writers examined the lack of an accepted and singular definition for genocide?",
+    "answer": "Jonassohn and Bj\u00f6rnson",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00177_Genocide.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "5733f9c64776f41900661615",
+    "question": "Some historians were critical of what exclusion in the definition of victims of genocide?",
+    "answer": "social and political groups",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00178_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "5733fb934776f41900661637",
+    "question": "Harff and Gurr's definition of genocide included the promotion and execution of what, by a state or its agents?",
+    "answer": "policies",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00179_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "5733fcd5d058e614000b6717",
+    "question": "In the writings of Rummel, what is the first and ordinary meaning of genocide?",
+    "answer": "murder by government",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00180_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "57340136d058e614000b6783",
+    "question": "In terms of failed states and non-state actors, the possession of weapons of mass destruction was an issue examined by which writer?",
+    "answer": "Adrian Gallagher",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00181_Genocide.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "573402a3d058e614000b6797",
+    "question": "Signatories to the CPPC are required to prevent and punish what?",
+    "answer": "acts of genocide",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00182_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "573404abd058e614000b67c9",
+    "question": "In 1948 the worldwide acceptance of international laws that defined and forbade genocide was promulgated by which treaty?",
+    "answer": "Convention on the Prevention and Punishment of the Crime of Genocide",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00183_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "573406d84776f41900661731",
+    "question": "Which court dismissed Nikola Jorgic's appeal against his conviction for genocide by a German court?",
+    "answer": "European Court of Human Rights",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00184_Genocide.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "5734087f4776f4190066174d",
+    "question": "In the 1990s, how many people were indicted for war crimes that were officially defined as genocide?",
+    "answer": "About 30",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00185_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "57340aae4776f41900661790",
+    "question": "What event occurred in March 2006 that essentially ended Milosevic's trial?",
+    "answer": "He died",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00186_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "57340c46d058e614000b6893",
+    "question": "What court was established under the aegis of the United Nations to prosecute genocidal crimes in Rwanda?",
+    "answer": "International Criminal Tribunal for Rwanda (ICTR)",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00187_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "57340e5dd058e614000b68b9",
+    "question": "What has been widely debated as a possible act of genocide in Sudan?",
+    "answer": "situation in Darfur",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00188_Genocide.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "57340f5bd058e614000b68cd",
+    "question": "To whom did the Security Council officially refer the situation in Darfur?",
+    "answer": "Prosecutor of the International Criminal Court",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00189_Genocide.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "573410864776f419006617e5",
+    "question": "In the build-up to genocide, what have other authors focused on?",
+    "answer": "structural conditions",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00190_Genocide.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Genocide"
+    }
+  },
+  {
+    "question_id": "5733bc38d058e614000b6187",
+    "question": "What is a modern common occurence with antibiotics?",
+    "answer": "resistance of bacteria",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00191_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733b31dd058e614000b609f",
+    "question": "What does the potency of antibacterials depend upon?",
+    "answer": "concentration",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00192_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733b4cf4776f419006610ca",
+    "question": "What do anitibiotics mostly target?",
+    "answer": "bacterial functions or growth processes",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00193_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733b6a2d058e614000b6122",
+    "question": "What are antibiotics in chemical terms?",
+    "answer": "semisynthetic modifications",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00194_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "573016fb947a6a140053d0b4",
+    "question": "What is one disease that has been nearly eradicated thanks to vaccines and antibiotics?",
+    "answer": "tuberculosis",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00195_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "573018d5947a6a140053d0e4",
+    "question": "What is one kind of therapy that may be used when a patience has an infection, but it has not been identified?",
+    "answer": "empirical therapy",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00196_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "57301a6b04bcaa1900d7719f",
+    "question": "What are two examples of minor side effects caused by some antibiotics?",
+    "answer": "fever and nausea",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00197_Antibiotics.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "57301bfca23a5019007fcd81",
+    "question": "What is one common result of using antibiotics from a young age?",
+    "answer": "increased body mass",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00198_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "57302106a23a5019007fcdf7",
+    "question": "Do antibiotics interact with birth control pills?",
+    "answer": "The majority of studies indicate antibiotics do interfere with contraceptive pills",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00199_Antibiotics.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "57302230a23a5019007fce13",
+    "question": "What is one potential issue with drinking alcohol while taking antibiotics?",
+    "answer": "decreased effectiveness",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00200_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5731c904b9d445190005e551",
+    "question": "What is part of hje the make up of bacterial strains?",
+    "answer": "Intrinsic antibacterial resistance",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00201_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733c4ca4776f419006611e4",
+    "question": "What are strains that are resistant to antibiotics called sometimes?",
+    "answer": "superbugs",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00202_Antibiotics.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733c6d84776f41900661208",
+    "question": "What are the two biggest reasons for resistance?",
+    "answer": "Inappropriate antibiotic treatment and overuse",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00203_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733c81c4776f4190066121c",
+    "question": "What is a way of improperly using antibiotics for those traveling?",
+    "answer": "prophylactic antibiotics",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00204_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733cb484776f41900661256",
+    "question": "What is the name of a US government agency tasked with trying to stop improper use of antibiotics?",
+    "answer": "US Interagency Task Force on Antimicrobial Resistance",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00205_Antibiotics.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733cd2bd058e614000b62b3",
+    "question": "When did the EU ban antibiotics for speeding up growth?",
+    "answer": "2003",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00206_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733d178d058e614000b6321",
+    "question": "What besides sick people are antibiotics used for?",
+    "answer": "animal husbandry",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00207_Antibiotics.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733d2444776f419006612d8",
+    "question": "What methods did people use before antibiotics to treat infections?",
+    "answer": "medicinal folklore",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00208_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733d3334776f419006612e2",
+    "question": "What type of organism has been reported to have worked on infections?",
+    "answer": "mold",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00209_Antibiotics.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733d4364776f419006612f2",
+    "question": "What was the first available antibiotic?",
+    "answer": "Prontosil",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00210_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733d4c24776f41900661304",
+    "question": "What was the first antibiotic developed from nature?",
+    "answer": "tyrothricin",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00211_Antibiotics.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733d5f24776f41900661314",
+    "question": "When was penicillin G first purified?",
+    "answer": "1942",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00212_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733d670d058e614000b6379",
+    "question": "What do vaccines need to work?",
+    "answer": "immune modulation or augmentation",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00213_Antibiotics.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733d6e64776f41900661328",
+    "question": "What has been talked about to treat resistant bacteria?",
+    "answer": "Phage therapy",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00214_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733d88b4776f41900661344",
+    "question": "How many antibiotics have been created in the last 7 years?",
+    "answer": "2",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00215_Antibiotics.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "5733d91e4776f4190066134a",
+    "question": "Who regulates antibiotic approval?",
+    "answer": "FDA",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00216_Antibiotics.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Antibiotics"
+    }
+  },
+  {
+    "question_id": "56cbd2356d243a140015ed66",
+    "question": "What was Fr\u00e9d\u00e9ric's nationalities?",
+    "answer": "Polish and French",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00217_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbd2f96d243a140015ed70",
+    "question": "At what age did Fr\u00e9d\u00e9ric move to Paris?",
+    "answer": "21",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00218_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbd4c56d243a140015ed7a",
+    "question": "What instrument did every composition by Fr\u00e9d\u00e9ric include?",
+    "answer": "piano",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00219_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbd8c66d243a140015ed85",
+    "question": "What was the degree of Fr\u00e9d\u00e9ric's association with political insurrection?",
+    "answer": "indirect",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00220_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbda8d6d243a140015ed8e",
+    "question": "In what village was Fr\u00e9d\u00e9ric born in?",
+    "answer": "\u017belazowa Wola",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00221_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbdbf36d243a140015ed99",
+    "question": "Who did Fr\u00e9d\u00e9ric's father marry in 1806?",
+    "answer": "Justyna Krzy\u017canowska",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00222_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbdcd16d243a140015eda2",
+    "question": "During what month did Fr\u00e9d\u00e9ric move to Warsaw with his family?",
+    "answer": "October",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00223_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbdea66d243a140015edac",
+    "question": "Who was Fr\u00e9d\u00e9ric's first professional teacher in music?",
+    "answer": "Wojciech \u017bywny",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00224_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbdfbf6d243a140015edb6",
+    "question": "In what year was the Saxon Palace taken by the Russian governor for use regarding the military?",
+    "answer": "1817",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00225_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbe1996d243a140015edc0",
+    "question": "During what years did Fr\u00e9d\u00e9ric visit the Warsaw Lyceum for lessons?",
+    "answer": "1823 to 1826",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00226_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbe2fd6d243a140015edcb",
+    "question": "Who was Fr\u00e9d\u00e9ric a guest of during his visit of Szafarnia in 1824 and 1825?",
+    "answer": "Dominik Dziewanowski",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00227_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbe5df6d243a140015edd4",
+    "question": "During what year did Fr\u00e9d\u00e9ric's youngest sister, Emilia, pass away?",
+    "answer": "1827",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00228_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbe9436d243a140015eddf",
+    "question": "Of the individuals that became intimate with Fr\u00e9d\u00e9ric during their stay at the family apartments, which two became part of Fr\u00e9d\u00e9ric's social environment in Paris?",
+    "answer": "Jan Matuszy\u0144ski and Julian Fontana",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00229_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbeb396d243a140015ede8",
+    "question": "Who did Fr\u00e9d\u00e9ric visit Berlin with in September 1828?",
+    "answer": "Feliks Jarocki",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00230_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbedde6d243a140015edf2",
+    "question": "What did Fr\u00e9d\u00e9ric compose after hearing Niccol\u00f2 Paganini perform on the violin?",
+    "answer": "Souvenir de Paganini",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00231_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbef3a6d243a140015edfc",
+    "question": "On what date did Fr\u00e9d\u00e9ric begin his journey into Western Europe?",
+    "answer": "2 November 1830",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00232_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbf12a6d243a140015ee06",
+    "question": "What event was Fr\u00e9d\u00e9ric a part of when he arrived in Paris during the later part of September in 1831?",
+    "answer": "the Polish Great Emigration",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00233_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbf37e6d243a140015ee10",
+    "question": "In what city did Fr\u00e9d\u00e9ric achieve celebrity status?",
+    "answer": "Paris",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00234_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbf5106d243a140015ee18",
+    "question": "Which friend of Fr\u00e9d\u00e9ric failed to achieve success in England?",
+    "answer": "Julian Fontana",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00235_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbf7d16d243a140015ee22",
+    "question": "Who gave Fr\u00e9d\u00e9ric his first significant public approval in regards to his compositions?",
+    "answer": "Robert Schumann",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00236_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbfa0e6d243a140015ee2d",
+    "question": "What was Fr\u00e9d\u00e9ric's favorite environment to perform in?",
+    "answer": "his own Paris apartment for small groups of friends",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00237_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbfbdd6d243a140015ee36",
+    "question": "Who did Fr\u00e9d\u00e9ric meet in the spring of 1834 at the Lower Rhenish Music Festival?",
+    "answer": "Felix Mendelssohn",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00238_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbfcda6d243a140015ee40",
+    "question": "Who was the recipient of Fr\u00e9d\u00e9ric's letter he wrote on 12 December 1831?",
+    "answer": "Woyciechowski",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00239_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cbff116d243a140015ee46",
+    "question": "What address did Fr\u00e9d\u00e9ric live at during his stay in Paris?",
+    "answer": "38 Rue de la Chauss\u00e9e-d'Antin",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00240_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cc02376d243a140015ee50",
+    "question": "What term describes the qualities of the relationship between Fr\u00e9d\u00e9ric and Liszt?",
+    "answer": "love-hate relationship",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00241_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cc06496d243a140015ee5a",
+    "question": "Who was the host of the gathering where Fr\u00e9d\u00e9ric was introduced to George Sand?",
+    "answer": "Marie d'Agoult",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00242_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cc07886d243a140015ee64",
+    "question": "What city did Fr\u00e9d\u00e9ric visit in June 1837?",
+    "answer": "London",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00243_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cc08eb6d243a140015ee6e",
+    "question": "How many doctors saw Fr\u00e9d\u00e9ric by the 3rd of December?",
+    "answer": "Three",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00244_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cc0d816d243a140015ee78",
+    "question": "What is stated as having a negative effect on Fr\u00e9d\u00e9ric's health during this productive time?",
+    "answer": "bad weather",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00245_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cc0f056d243a140015ee83",
+    "question": "What event were Chopin and Sand at on 26 July 1840?",
+    "answer": "Berlioz's Grande symphonie fun\u00e8bre et triomphale",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00246_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cc100b6d243a140015ee8a",
+    "question": "What is the example given of a work produced by Fr\u00e9d\u00e9ric during calm summers at Nohant?",
+    "answer": "Polonaise in A-flat major, Op. 53",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00247_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cc12376d243a140015ee92",
+    "question": "In which year did Chopin begin experiencing a serious decline in health?",
+    "answer": "1842",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00248_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cc13956d243a140015ee9c",
+    "question": "What was the name of Sand's daughter's fiance that contributed to deteriorating the relationship between Sand and Chopin?",
+    "answer": "Auguste Cl\u00e9singer",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00249_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cc15956d243a140015eea8",
+    "question": "What was the name of the single piece of work he wrote in 1844?",
+    "answer": "Op. 58 sonata",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00250_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cc16bb6d243a140015eeb1",
+    "question": "In what month and year did Chopin give his final performance?",
+    "answer": "February 1848",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00251_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cea7efaab44d1400b888f5",
+    "question": "What television station made a documentary on Chopin?",
+    "answer": "BBC",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00252_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cf4e5faab44d1400b88f90",
+    "question": "What was the name of the 1945 movie released about Chopin?",
+    "answer": "A Song to Remember",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00253_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cf4ee2aab44d1400b88fac",
+    "question": "When was the first fictionalized account of Chopin's life?",
+    "answer": "1901",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00254_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cf50b2aab44d1400b88fbd",
+    "question": "An 1830 sonnet was written about Chopin by what man?",
+    "answer": "Leon Ulrich",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00255_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cf5187aab44d1400b88fc4",
+    "question": "The Warsaw Chopin Society holds the Grand prix du disque de F. Chopin how often?",
+    "answer": "every five years.",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00256_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cf5284aab44d1400b88fca",
+    "question": "What year was the earliest Chopin recording created?",
+    "answer": "1895",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00257_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cf5376aab44d1400b88fd8",
+    "question": "What is the name of the oldest music essay competition?",
+    "answer": "International Chopin Piano Competition",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00258_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cf5433aab44d1400b88fee",
+    "question": "What is the name of the ballet that included Chopin's work?",
+    "answer": "Chopiniana",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00259_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfe4a4234ae51400d9c015",
+    "question": "Where did Chopin head to during the Revolution of 1848?",
+    "answer": "London",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00260_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfe6cf234ae51400d9c03b",
+    "question": "Where did Chopin stay while in London?",
+    "answer": "Dover Street",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00261_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfe792234ae51400d9c05b",
+    "question": "Where did Jane Stirling invite Chopin?",
+    "answer": "Scotland",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00262_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfe7f4234ae51400d9c05f",
+    "question": "When did Chopin last appear in public?",
+    "answer": "16 November 1848",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00263_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfe87e234ae51400d9c06d",
+    "question": "Who did Chopin play for while she sang?",
+    "answer": "Delfina Potocka",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00264_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfe911234ae51400d9c085",
+    "question": "When did his sister come to stay with Chopin?",
+    "answer": "June 1849",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00265_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfe9df234ae51400d9c0a1",
+    "question": "Why did Chopin request being cut open after his death?",
+    "answer": "fear of being buried alive",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00266_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfeaa3234ae51400d9c0b3",
+    "question": "What is listed as Chopin's official cause of death?",
+    "answer": "tuberculosis",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00267_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfeae2234ae51400d9c0b9",
+    "question": "Where was Chopin's funeral held?",
+    "answer": "Church of the Madeleine",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00268_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfeb52234ae51400d9c0bf",
+    "question": "What song was sung at Chopin's funeral?",
+    "answer": "Mozart's Requiem",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00269_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfec4b234ae51400d9c0cd",
+    "question": "Who sculpted Chopin's tombstone?",
+    "answer": "Cl\u00e9singer",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00270_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfec7b234ae51400d9c0d7",
+    "question": "How many of Chopin's works still exist?",
+    "answer": "Over 230",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00271_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfed0f234ae51400d9c0db",
+    "question": "Whose piano method did Chopin teach his students?",
+    "answer": "Clementi",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00272_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfed8a234ae51400d9c0e1",
+    "question": "Who is credited with creating the nocturne?",
+    "answer": "John Field",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00273_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfee5d234ae51400d9c0f7",
+    "question": "How many polonaises were published while Chopin lived?",
+    "answer": "seven",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00274_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cfef3c234ae51400d9c10d",
+    "question": "What is another title Op. 10, No. 12 has garnered? ",
+    "answer": "the Revolutionary \u00c9tude",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00275_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff00f234ae51400d9c113",
+    "question": "What was the last number Chopin gave to an opus?",
+    "answer": "65",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00276_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff0c3234ae51400d9c123",
+    "question": "The Kobyla\u0144ska Catalogue was named for who?",
+    "answer": "Krystyna Kobyla\u0144ska",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00277_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff179234ae51400d9c131",
+    "question": "Who released the first collection of Chopin's works?",
+    "answer": "Breitkopf & H\u00e4rtel",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00278_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff256234ae51400d9c145",
+    "question": "What is central to Chopin's process?",
+    "answer": "Improvisation",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00279_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff2e0234ae51400d9c14b",
+    "question": "What piece does J. Barrie Jones pinpoint as a great example of Chopin's palette?",
+    "answer": "the Barcarolle Op. 60",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00280_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff351234ae51400d9c14d",
+    "question": "Chopin's mazurkas contain more of what than his other compositions? ",
+    "answer": "folk features",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00281_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff390234ae51400d9c151",
+    "question": "What time are Chopin's polonaises written in?",
+    "answer": "triple time",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00282_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff3f4234ae51400d9c153",
+    "question": "How many nocturnes did Chopin compose?",
+    "answer": "21",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00283_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff427234ae51400d9c157",
+    "question": "What pieces of his did Chopin use to teach his technique?",
+    "answer": "\u00e9tudes",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00284_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff49a234ae51400d9c161",
+    "question": "What piece of Bach's did Chopin take inspiration for his preludes?",
+    "answer": "The Well-Tempered Clavier",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00285_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff536234ae51400d9c165",
+    "question": "How many movements are No. 2, Op. 35 and No. 3, Op 58 in?",
+    "answer": "four",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00286_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff5a8234ae51400d9c173",
+    "question": "Chopin's chord progressions are similar in style to what other composer?",
+    "answer": "Claude Debussy",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00287_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff635234ae51400d9c184",
+    "question": "What was Chopin's style based upon?",
+    "answer": "independent finger technique",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00288_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff6f3234ae51400d9c191",
+    "question": "According to J. Barrie Jones who was the only true successor to Chopin?",
+    "answer": "Karol Szymanowski",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00289_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff817234ae51400d9c1a3",
+    "question": "Who wrote that the current large concert style conflicts with Chopin's preference of intimate performances?",
+    "answer": "Jonathan Bellman",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00290_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff885234ae51400d9c1b3",
+    "question": "Chopin's compositions are often played with what?",
+    "answer": "rubato",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00291_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cff905234ae51400d9c1b7",
+    "question": "According to who did Chopin demand strictly sticking with rhythm?",
+    "answer": "Friederike M\u00fcller",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00292_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cffa2a234ae51400d9c1cf",
+    "question": "Chopin was noted as introducing music to what?",
+    "answer": "sense of nationalism",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00293_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cffb2b234ae51400d9c1e1",
+    "question": "Who said that Chopin's familiarity with Polish music was more \"urbanised\"  than true folk music?",
+    "answer": "Barbara Milewski",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00294_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cffba5234ae51400d9c1f1",
+    "question": "William Atwood suggested that Chopin's music wasn't purposely patriotic but what?",
+    "answer": "intuitive",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00295_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cffc2b234ae51400d9c1ff",
+    "question": "Arthur Hutchings stated that Chopin's lack of what made him special?",
+    "answer": "Byronic flamboyance",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00296_Fr\u00e9d\u00e9ric_Chopin.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cffcf3234ae51400d9c20d",
+    "question": "In what suite did Schumann name a work for Chopin?",
+    "answer": "Carnaval",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00297_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cffdaa234ae51400d9c226",
+    "question": "Who dedicated his 1915 piano \u00c9tudes to Chopin?",
+    "answer": "Debussy",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00298_Fr\u00e9d\u00e9ric_Chopin.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Fr\u00e9d\u00e9ric_Chopin"
+    }
+  },
+  {
+    "question_id": "56cc239e6d243a140015eeb7",
+    "question": "Who were Wang Jiawei and Nyima Gyaincain?",
+    "answer": "Mainland Chinese scholars",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00299_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cc27346d243a140015eeba",
+    "question": "What important trade did the Ming Dynasty have with Tibet?",
+    "answer": "horse trade",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00300_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cc306b6d243a140015eec5",
+    "question": "What did the Tibetans use against Ming forays?",
+    "answer": "armed resistance",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00301_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cc36926d243a140015eece",
+    "question": "In what century did the Tibetan Empire fall?",
+    "answer": "the 9th century",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00302_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cc3ad16d243a140015eed8",
+    "question": "When did the Five Dynasties and Ten Kingdoms period of China take place?",
+    "answer": "907\u2013960",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00303_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cc41416d243a140015eee2",
+    "question": "Which ruler took Western Xia under their control?",
+    "answer": "Genghis Khan",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00304_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cc44b76d243a140015eeec",
+    "question": "Who was the Mongol prince?",
+    "answer": "Godan",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00305_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cc50756d243a140015eef6",
+    "question": "How many states were ruled by myriarchies?",
+    "answer": "thirteen",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00306_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cc52186d243a140015ef00",
+    "question": "When did Kublai Khan conquer the song dynasty?  ",
+    "answer": "1279",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00307_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cc59cd6d243a140015ef34",
+    "question": "What year was the Sakya viceregal regime eradicated? ",
+    "answer": "1358",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00308_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cc5e026d243a140015ef3c",
+    "question": "Who created the Ming Dynasty? ",
+    "answer": "Zhu Yuanzhang",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00309_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cc5fd66d243a140015ef50",
+    "question": "Who was the fourth Karmapa Lama?",
+    "answer": "Rolpe Dorje",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00310_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cccb3c62d2951400fa64be",
+    "question": "Who created a law that did not allow Han Chinese to learn the beliefs of Tibetan Buddhism?",
+    "answer": "Ming government",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00311_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ccd5bc62d2951400fa64c6",
+    "question": "What years did the Qing dynasty rule?",
+    "answer": "1644\u20131912",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00312_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ccd9b562d2951400fa64d0",
+    "question": "How many princes of Dharma were assigned by the Ming court?",
+    "answer": "three",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00313_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ccde7862d2951400fa64d8",
+    "question": "who was a professor of the University of Washington?",
+    "answer": "Turrell V. Wylie",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00314_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ccea7c62d2951400fa64de",
+    "question": "Who supported van Praag's beliefs? ",
+    "answer": "historian Tsepon W. D. Shakabpa",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00315_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ccea7f62d2951400fa64e2",
+    "question": "Who believed that the Ming court had full sovereignty over Tibet?",
+    "answer": "Wang and Nyima",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00316_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cceda862d2951400fa64ec",
+    "question": "Who wrote the book The Story of Tibet?",
+    "answer": "Journalist and author Thomas Laird",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00317_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ccf12b62d2951400fa64f2",
+    "question": "How did the The Columbia Encyclopedia describe the Yuan dynasty?",
+    "answer": "A Mongol dynasty of China",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00318_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ccf53362d2951400fa64fd",
+    "question": "When did Ayurbarwada Buyantu Khan reign?",
+    "answer": "1311\u20131320",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00319_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ccf96562d2951400fa6506",
+    "question": "Who abolished the policy council?",
+    "answer": "the Ming",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00320_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd480b62d2951400fa650e",
+    "question": "Where is the China Tibetology Research Center located?",
+    "answer": "Beijing",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00321_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd4a5162d2951400fa6516",
+    "question": "What was the name of the Tibetologist?",
+    "answer": "John Powers",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00322_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd556f62d2951400fa651c",
+    "question": "What was the western regions composed of?",
+    "answer": "the Tarim Basin and oasis of Turpan",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00323_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd58c362d2951400fa6520",
+    "question": "What title was given by the Yuan court to Tai Situ Changchub Gyaltsen ?",
+    "answer": "Education Minister",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00324_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd5ccc62d2951400fa6532",
+    "question": "Who divided Central Tibet into districts? ",
+    "answer": "Changchub Gyaltsen",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00325_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd5f5b62d2951400fa654c",
+    "question": "Who did the Hongwu Emperor grant the title Initiation State Master to?",
+    "answer": "Sagya Gyaincain",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00326_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd606a62d2951400fa6556",
+    "question": "Who lost their power over Tibet?",
+    "answer": "the Phagmodrupa",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00327_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd62e262d2951400fa655e",
+    "question": "The Ming Dynasty granted what titles to lamas of schools?",
+    "answer": "the Karmapa Kargyu",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00328_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd64e762d2951400fa6569",
+    "question": "When did the Ming first request Tsongkhapa to come to court?",
+    "answer": "1407",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00329_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd669562d2951400fa6572",
+    "question": "Who believed the Ming reappointed old Yuan dynasty officials in Tibet?",
+    "answer": "Dawa Norbu",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00330_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd682162d2951400fa658c",
+    "question": "Who did the Ming appoint titles to?",
+    "answer": "eastern Tibetan princes",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00331_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd6a3d62d2951400fa659c",
+    "question": "What was the name of the  eunuch?",
+    "answer": "Yang Sanbao",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00332_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd6b0562d2951400fa65a6",
+    "question": "Who did the Gelug exchange gifts with?",
+    "answer": "the Ming court",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00333_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd6e9062d2951400fa65ac",
+    "question": "Regardless of their sectarian affiliations, who did the Ming grant titles to?",
+    "answer": "various lamas",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00334_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd70e962d2951400fa65b2",
+    "question": "Who believed that the Ming had no real authority over Tibet?",
+    "answer": "Melvyn C. Goldstein",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00335_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd727662d2951400fa65ba",
+    "question": "What year did the Jianwen Emperor reign start and end?",
+    "answer": "1398\u20131402",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00336_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd73b562d2951400fa65cc",
+    "question": "Who did the Yongle Emperor send to Tibet?",
+    "answer": "Hou Xian and the Buddhist monk Zhi Guang",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00337_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd779762d2951400fa65dc",
+    "question": "When did Deshin Shekpa travels start?",
+    "answer": "1403",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00338_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd798262d2951400fa65f6",
+    "question": "At what temple did the ceremonies for the Yongle Emperor's deceased parents take place?",
+    "answer": "Linggu Temple",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00339_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd7c1962d2951400fa661e",
+    "question": "Who imposed on the military might on Tibet in the past? ",
+    "answer": "the Mongols",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00340_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd7dda62d2951400fa6640",
+    "question": "Who did the Yongle Emperor have a conflict with?",
+    "answer": "Jianwen Emperor",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00341_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd8d1462d2951400fa66b8",
+    "question": "According to Norbu who failed to realize the significance of the religious aspect of the Ming-Tibetan relationship?",
+    "answer": "Chinese Communist historians",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00342_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd8d1a62d2951400fa66c2",
+    "question": "What years did the Zhengtong Emperor reign?",
+    "answer": "1435\u20131449",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00343_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd8d2162d2951400fa66cc",
+    "question": "Who did the Ming cut off all relations with?",
+    "answer": "the Karmapa hierarchs",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00344_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd8d2462d2951400fa66d5",
+    "question": "Why did Yongle order the construction?",
+    "answer": "to facilitate trade with Tibet",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00345_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd8d2762d2951400fa66de",
+    "question": "Why does Van Praag believe the Ming court set up a diplomatic delegation with Tibet?",
+    "answer": "to secure urgently needed horses",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00346_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd8d2962d2951400fa66e8",
+    "question": "Who did the Ming trade horses with?",
+    "answer": "Tibet",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00347_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd8f8962d2951400fa6716",
+    "question": "When did the Hongwu Emperor use military force in Tibet?",
+    "answer": "the 14th century",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00348_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cd982562d2951400fa6770",
+    "question": "What did the mid Ming dynasty discussion focus mainly on?",
+    "answer": "recovery of the Ordos region",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00349_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cdaa2662d2951400fa67ec",
+    "question": "What policy does Luciano Petech and Sato Hisashi claim the Ming held towards the Tibet?",
+    "answer": "divide-and-rule",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00350_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cdac5e62d2951400fa67f4",
+    "question": "Who were the Rinpungpa leaders related to?",
+    "answer": "the Phagmodrupa",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00351_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cdae5962d2951400fa67fe",
+    "question": "When did the Zhengde Emperor rule? ",
+    "answer": "1505\u20131521",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00352_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce1d0caab44d1400b8845e",
+    "question": "Who said Tibet  wasn't an integral part of of China?",
+    "answer": "Chinese writers of the early 20th century",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00353_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce1e45aab44d1400b8847a",
+    "question": "During Which dynasty does Josef Kolma\u0161 claim Tibet was considered an organic part of China?",
+    "answer": "the Qing dynasty",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00354_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce2752aab44d1400b884d2",
+    "question": "Who does P. Christiaan Klieger claim to have had a mutual role of religious prelate?",
+    "answer": "the Tibetan lamas and Mongol khans",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00355_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce2b2daab44d1400b884f0",
+    "question": "When was Tibet included into the territory of Yuan dynasty's China?",
+    "answer": "the 13th century",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00356_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce3406aab44d1400b8856c",
+    "question": "When did the Jiajing Emperor reign? ",
+    "answer": "1521\u20131567",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00357_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce362faab44d1400b885c6",
+    "question": "Who was Zhengde's successor? ",
+    "answer": "Jiajing",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00358_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce3d3aaab44d1400b885ea",
+    "question": "What region did the Tumed Mongols move into?",
+    "answer": "the Kokonor region",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00359_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce3ed1aab44d1400b885fe",
+    "question": "What practice did Altan Khan put to an end?",
+    "answer": "the native Mongol practices of shamanism and blood sacrifice",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00360_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce4100aab44d1400b88612",
+    "question": "Who was Altan Khan's nominal superior?",
+    "answer": "T\u00fcmen Khan",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00361_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce42afaab44d1400b88620",
+    "question": "Who was given the grandiose title?",
+    "answer": "Sonam Gyatso",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00362_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce43ebaab44d1400b88632",
+    "question": "Who did the Ming dynasty showed favors to?",
+    "answer": "the third Dalai Lama",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00363_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce451caab44d1400b8863c",
+    "question": "What title was the fourth Dalai Lama granted? ",
+    "answer": "Master of Vajradhara",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00364_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce4821aab44d1400b88656",
+    "question": "Who's presence increased in Tibet?",
+    "answer": "the Mongols",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00365_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce4a58aab44d1400b88668",
+    "question": "When were the Rinbung princes overthrown?",
+    "answer": "1565",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00366_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce4b8baab44d1400b8867a",
+    "question": "Who did the 5th Dalai Lama beg for help from?",
+    "answer": "the Mongol prince G\u00fcshi Khan",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00367_Sino-Tibetan_relations_during_the_Ming_dynasty.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce4d2baab44d1400b8868e",
+    "question": "Who did G\u00fcshi Khan organize a welcome ceremony for?",
+    "answer": "Lozang Gyatso",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00368_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce4f64aab44d1400b886a2",
+    "question": "Who did the the Chinese Ming dynasty fall to?",
+    "answer": "the rebellion of Li Zicheng",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00369_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56ce5125aab44d1400b886ac",
+    "question": "Who tried to spread their territory into Tibet?",
+    "answer": "the Dzungar Mongols",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00370_Sino-Tibetan_relations_during_the_Ming_dynasty.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "Sino-Tibetan_relations_during_the_Ming_dynasty"
+    }
+  },
+  {
+    "question_id": "56cc55856d243a140015ef0a",
+    "question": "Which company produces the iPod?",
+    "answer": "Apple",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00371_IPod.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc55fa6d243a140015ef14",
+    "question": "In addition to playing music, what other function can the iPod perform?",
+    "answer": "data storage",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00372_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc56856d243a140015ef1e",
+    "question": "What Apple program is used to communicate between computers and portable devices?",
+    "answer": "iTunes",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00373_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc57466d243a140015ef24",
+    "question": "Prior to iOS 5, how many apps were required to play music and videos on iPhone and iPad?",
+    "answer": "one",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00374_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc58436d243a140015ef2a",
+    "question": "What processor model is used in the iPod Touch?",
+    "answer": "A8",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00375_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc5f3f6d243a140015ef46",
+    "question": "In what year was the iPod first introduced?",
+    "answer": "2001",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00376_IPod.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc60186d243a140015ef5a",
+    "question": "Which company worked with Apple in creating the user interface for the iPod?",
+    "answer": "Pixo",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00377_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc60a36d243a140015ef64",
+    "question": "In what year was a special edition of the iPod produced?",
+    "answer": "2006",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00378_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc61346d243a140015ef6e",
+    "question": "Apple was involved in a lawsuit with which company in 2007?",
+    "answer": "Burst.com",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00379_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc62406d243a140015ef78",
+    "question": "Who came up with the name for Apple's portable mp3 player?",
+    "answer": "Vinnie Chieco",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00380_IPod.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc62ce6d243a140015ef82",
+    "question": "When were images of new iPod colors leaked?",
+    "answer": "mid-2015",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00381_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc643d6d243a140015ef88",
+    "question": "What audio deficiency was found in the 3rd gen iPods?",
+    "answer": "weak bass response",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00382_IPod.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc655c6d243a140015ef92",
+    "question": "What acoustic element could be distorted by different audio settings in iPods prior to 2007?",
+    "answer": "Bass",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00383_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc66326d243a140015ef98",
+    "question": "What type of sensory issue was a concern prior to the release of 5th gen iPods?",
+    "answer": "hearing loss",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00384_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc66d16d243a140015efa2",
+    "question": "What was the first type of connection used by the iPod to charge and transfer files?",
+    "answer": "FireWire",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00385_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc6e346d243a140015efa8",
+    "question": "In which generation did iPod start providing compatibility with USB?",
+    "answer": "third generation",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00386_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc7f9c6d243a140015efb2",
+    "question": "Which iPod accessory was made by Apple but is no longer produced?",
+    "answer": "iPod Hi-Fi",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00387_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc803f6d243a140015efbc",
+    "question": "What new connector did Apple unveil on September 12, 2012?",
+    "answer": "Lightning",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00388_IPod.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc81246d243a140015efc6",
+    "question": "What is the name of an Apple-produced iPod accessory?",
+    "answer": "iPod Hi-Fi",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00389_IPod.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc81e06d243a140015efd0",
+    "question": "What company was first to create a means of connecting the iPod to an automobile?",
+    "answer": "BMW",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00390_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc83056d243a140015efd8",
+    "question": "What companies have developed iPod interfacing for their stereo systems?",
+    "answer": "JVC, Pioneer, Kenwood, Alpine, Sony, and Harman Kardon",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00391_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc84ab6d243a140015efe2",
+    "question": "In 2007, which airlines made deals to include iPod connections on their planes?",
+    "answer": "United, Continental, Delta, and Emirates",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00392_IPod.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc858b6d243a140015efe8",
+    "question": "What is the name of an audio format developed by Apple?",
+    "answer": "Apple Lossless",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00393_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc86f26d243a140015eff2",
+    "question": "How many hosts are recognized by an iPod the first time they're used?",
+    "answer": "one",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00394_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc88386d243a140015effc",
+    "question": "How many buttons do most iPods use?",
+    "answer": "five",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00395_IPod.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc88a56d243a140015f006",
+    "question": "When was the Apple iTunes Store launched?",
+    "answer": "April 29, 2003",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00396_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc89c46d243a140015f00e",
+    "question": "When the iTunes store was launched, what type of file format was used?",
+    "answer": "AAC",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00397_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc8b576d243a140015f023",
+    "question": "What are two stores which sell files with DRM not compatible with iPods?",
+    "answer": "Napster and MSN Music",
+    "citations": [
+      {
+        "file": "data\\corpus\\doc_00398_IPod.md"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  },
+  {
+    "question_id": "56cc911e6d243a140015f02a",
+    "question": "What company ended its deal with Apple's music store in July of 2007?",
+    "answer": "Universal Music Group",
+    "citations": [
+      {
+        "file": "data\\corpus\\wiki_00399_IPod.txt"
+      }
+    ],
+    "type": "factoid",
+    "metadata": {
+      "topic": "IPod"
+    }
+  }
+]

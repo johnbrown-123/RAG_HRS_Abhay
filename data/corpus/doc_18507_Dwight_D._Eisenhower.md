@@ -1,0 +1,7 @@
+# Dwight_D._Eisenhower
+
+## Overview
+His parents set aside specific times at breakfast and at dinner for daily family Bible reading. Chores were regularly assigned and rotated among all the children, and misbehavior was met with unequivocal discipline, usually from David. His mother, previously a member (with David) of the River Brethren sect of the Mennonites, joined the International Bible Students Association, later known as Jehovah's Witnesses. The Eisenhower home served as the local meeting hall from 1896 to 1915, though Eisenhower never joined the International Bible Students. His later decision to attend West Point saddened his mother, who felt that warfare was "rather wicked," but she did not overrule him. While speaking of himself in 1948, Eisenhower said he was "one of the most deeply religious men I know" though unattached to any "sect or organization". He was baptized in the Presbyterian Church in 1953.
+
+## Details
+Generated for HRS Challenge.

@@ -1,0 +1,7 @@
+# Separation_of_powers_under_the_United_States_Constitution
+
+## Overview
+Marshall's words and future court decisions gave Congress much latitude in delegating powers. It was not until the 1930s that the Supreme Court held a delegation of authority unconstitutional. In a case involving the creation of the National Recovery Administration called A.L.A. Schechter Poultry Corp. v. United States, 295 U.S. 495 (1935), Congress could not authorize the president to formulate codes of "fair competition." It was held that Congress must set some standards governing the actions of executive officers. The Court, however, has deemed that phrases such as "just and reasonable," "public interest" and "public convenience" suffice.
+
+## Details
+Generated for HRS Challenge.

@@ -1,0 +1,7 @@
+# University_of_Kansas
+
+## Overview
+According to the journal DesignIntelligence, which annually publishes "America's Best Architecture and Design Schools," the School of Architecture and Urban Design at the University of Kansas was named the best in the Midwest and ranked 11th among all undergraduate architecture programs in the U.S in 2012.
+
+## Details
+Generated for HRS Challenge.
